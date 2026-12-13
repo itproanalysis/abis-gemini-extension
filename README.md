@@ -1,4 +1,4 @@
-# ABIS Interior for Gemini CLI · 동방인테리어 Gemini CLI 확장 (v1.8.0)
+# ABIS Interior for Gemini CLI · 동방인테리어 Gemini CLI 확장 (v1.8.1)
 
 Official Gemini CLI extension for **[ABIS Studio](https://abis.now/studio)** & **[Dongbang Interior (동방인테리어)](https://abis.now)** — a 30+ year Korean home interior and remodeling contractor based in Jayang-dong, Gwangjin-gu, Seoul (`서울 광진구 자양로6길 17`), serving **Seoul, Gyeonggi, and Incheon**.
 
@@ -12,9 +12,15 @@ gemini extensions install https://github.com/itproanalysis/abis-gemini-extension
 
 Restart Gemini CLI and use `/mcp` to check `abis`. This is a remote Streamable HTTP connection (`https://abis.now/api/mcp/public`). No ABIS login, API key, local server, dependency install, or additional executable is needed. Gemini CLI itself uses your existing Google authentication and applicable plan.
 
-To install from a release download, extract `abis-gemini-1.8.0.zip` and run `gemini extensions install <extracted-folder>`.
+To install from a release download, extract `abis-gemini-1.8.1.zip` and run `gemini extensions install <extracted-folder>`.
 
 Looking for **Claude Code, Cursor, VS Code · Copilot, Codex, Zed, Goose, Mistral Le Chat, OpenAPI, Postman, or n8n**? See **[itproanalysis/abis-integrations](https://github.com/itproanalysis/abis-integrations)** and **[abis.now/integrations](https://abis.now/integrations)**.
+
+## What's New in v1.8.1
+
+- **Direct answers for search terms**: `search_interior_answers` now returns `recommendation` and `universeLinks`, so a matching guide, side-by-side material comparison (e.g. 실크 벽지) or the remodeling planner (리모델링 일정) can be cited even when no question article matches.
+- **Pet-friendly photo guide**: circulation and cleaning priorities are supported.
+- Same six public tools, no sign-in. Protocol verification: https://abis.now/review/mcp-protocol-1.8.1.json
 
 ## What's New in v1.8.0
 

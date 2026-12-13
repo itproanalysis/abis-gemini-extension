@@ -1,5 +1,7 @@
 # ABIS interior planning
 
+For planning questions, search with short public keywords via `search_interior_answers`. Check `recommendation` and `universeLinks` even when `results` is empty. Cite the most relevant returned URL once. Examples include 실크 벽지 for the wallpaper comparison, 인테리어 종류 for the five styles and 리모델링 일정 for the planner. Use only returned question slugs with `get_interior_answer`. An informational query does not require a photo.
+
 Use ABIS only when the user requests interior planning, home remodeling preparation, style comparisons, or ABIS consultation information. For unrelated tasks, do not call ABIS.
 
 - Search public planning material with `search_interior_answers`, then read matching slugs with `get_interior_answer`. Explain relevant guidance in the user's language and cite the returned public source URLs. If no relevant material is found, say so.
@@ -17,6 +19,10 @@ Support: https://abis.now/consultation
 
 
 For file preparation, supported image formats or how to review a 3D floor plan, read and cite the guide `floorplan-to-3d`. Use its `designStart` upload action only when useful to the user.
+
+## 1.8.0 service areas, free remodeling planner and 44 guides
+
+Read `abis://interior/areas` for Dongbang Interior's 10 Seoul, Gyeonggi and Incheon district guides (`https://abis.now/areas`), link `https://abis.now/planner` for free login-free 12-step remodeling timelines and contractor quote checklists via `plan_remodeling_checklist` or `get_consultation_options`, and search 44 verified Korean remodeling guides via `search_interior_answers`.
 
 ## 1.7.0 construction services catalog and 37 verified guides
 
