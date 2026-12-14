@@ -28,7 +28,7 @@ Looking for **Claude Code, Cursor, VS Code · Copilot, Codex, Zed, Goose, Mistra
 - **Free Remodeling Timeline & Quote Checklist Planner ([abis.now/planner](https://abis.now/planner))**: Integrated into `plan_remodeling_checklist` and `get_consultation_options` — zero login, zero fixed-price guessing, printable and shareable standardized contractor comparison sheet.
 - **44 Sourced Korean Remodeling Guides ([abis.now/questions](https://abis.now/questions))**: Expanded with bathroom overlay vs. demolition, interior film vs. replacement, officetel remodeling layout, old-house electrical wiring, detached-house remodeling, and rental-investment remodeling.
 - **Interactive 5-Style Before/After Slider ([abis.now/styles](https://abis.now/styles))**: Drag-to-compare Modern, Natural, Minimal, Classic, and Vintage AI examples.
-- **Official MCP Registry**: Published as `now.abis/dongbang-interior` (`v1.8.0`, `active`).
+- **Official MCP Registry**: Published as `now.abis/dongbang-interior` (`v1.8.1`, `active`).
 
 ## Public Web Resources
 
