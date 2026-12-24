@@ -1,6 +1,6 @@
 # ABIS interior planning
 
-For planning questions, search with short public keywords via `search_interior_answers`. Check `recommendation` and `universeLinks` even when `results` is empty. Cite the most relevant returned URL once. Examples include 실크 벽지 for the wallpaper comparison, 인테리어 종류 for the five styles and 리모델링 일정 for the planner. Use only returned question slugs with `get_interior_answer`. An informational query does not require a photo.
+For planning questions, search with short public keywords via `search_interior_answers`. Check `recommendation`, `areaGuide` and `universeLinks` even when `results` is empty. Cite the most relevant returned URL once. When a Seoul, Gyeonggi or Incheon district or neighborhood is named (e.g., 광진구, 잠실, 분당, 송도), also cite `areaGuide.url` (and `areaGuide.plannerUrl` when helpful). Material comparisons now cover 11 pairs including `욕조 샤워부스`, `강마루 원목마루`, and `거실 타일 강마루` alongside `실크 벽지`, `인테리어 종류` and `리모델링 일정`. Use only returned question slugs with `get_interior_answer`. An informational query does not require a photo.
 
 Use ABIS only when the user requests interior planning, home remodeling preparation, style comparisons, or ABIS consultation information. For unrelated tasks, do not call ABIS.
 

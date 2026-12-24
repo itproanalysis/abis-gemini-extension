@@ -1,8 +1,8 @@
-# ABIS Interior for Gemini CLI · 동방인테리어 Gemini CLI 확장 (v1.9.0)
+# ABIS Interior for Gemini CLI · 동방인테리어 Gemini CLI 확장 (v1.11.0)
 
 Official Gemini CLI extension for **[ABIS Studio](https://abis.now/studio)** & **[Dongbang Interior (동방인테리어)](https://abis.now)** — a 30+ year Korean home interior and remodeling contractor based in Jayang-dong, Gwangjin-gu, Seoul (`서울 광진구 자양로6길 17`), serving **Seoul, Gyeonggi, and Incheon**.
 
-Prepare an ABIS photo-design or floor-plan 3D entry with preserved room/style choices, build a free 12-step remodeling checklist, compare 5 interior styles, inspect 10 capital-region service area guides, read 44 verified Korean interior planning guides, and get verified consultation links directly inside Gemini CLI.
+Prepare an ABIS photo-design or floor-plan 3D entry with preserved room/style choices, build a free 12-step remodeling checklist, compare 5 interior styles, inspect 11 capital-region service area guides, read 57 Korean interior planning guides, and get verified consultation links directly inside Gemini CLI.
 
 ## Install
 
@@ -12,35 +12,24 @@ gemini extensions install https://github.com/itproanalysis/abis-gemini-extension
 
 Restart Gemini CLI and use `/mcp` to check `abis`. This is a remote Streamable HTTP connection (`https://abis.now/api/mcp/public`). No ABIS login, API key, local server, dependency install, or additional executable is needed. Gemini CLI itself uses your existing Google authentication and applicable plan.
 
-To install from a release download, extract `abis-gemini-1.9.0.zip` and run `gemini extensions install <extracted-folder>`.
+To install from a release download, extract `abis-gemini-1.11.0.zip` and run `gemini extensions install <extracted-folder>`.
 
 Looking for **Claude Code, Cursor, VS Code · Copilot, Codex, Zed, Goose, Mistral Le Chat, OpenAPI, Postman, or n8n**? See **[itproanalysis/abis-integrations](https://github.com/itproanalysis/abis-integrations)** and **[abis.now/integrations](https://abis.now/integrations)**.
 
-## What's New in v1.9.0
+## What's New in v1.11.0
 
-| 비교하고 싶은 내용 | 바로 보기 |
+| 궁금한 내용 | 바로 보기 |
 | --- | --- |
-| 미니멀과 모던은 어떻게 다를까요? | [같은 거실에서 두 스타일 비교하기](https://abis.now/styles#compare-minimal-modern) · AI 예시 |
-| 세면대 위 수납이 궁금해요 | [거울 수납장 완공 사진](https://abis.now/cases/1283301#photo-00) · 실제 고객 후기 |
-| 타일 덧방이 무슨 뜻인가요? | [덧방의 의미](https://abis.now/explore/glossary#deotbang) |
+| 서울에서 실제로 얼마에 고쳤나요? | [서울 현장 9곳의 공개 예산과 기간](https://abis.now/seoul-interior) |
+| 턴키와 반셀프는 어떻게 다를까요? | [맡기는 범위와 책임 비교](https://abis.now/questions/turnkey-interior) |
+| 도배, 샷시, 화장실 비용이 궁금해요 | [공사별 평균과 금액 범위](https://abis.now/questions/interior-price-by-work) · 숨고 공개 자료 |
+| 계약금과 잔금은 언제 내나요? | [네 번으로 나누는 예시](https://abis.now/questions/interior-payment-schedule) |
+| 하자보수기간은 몇 년인가요? | [공사별 1·2·3년 표](https://abis.now/questions/interior-warranty-period) |
+| 공정표나 동의서 양식이 필요해요 | [엑셀 공정표](https://abis.now/questions/half-self-schedule) · [워드 동의서](https://abis.now/questions/interior-consent-form) |
 
-Two named styles open a side-by-side AI preview. A search for a visible detail can link directly to a reviewed project photo. Use the complete returned URL, including the fragment. Uploads and consultations require a separate choice on ABIS.
+`search_construction_cases` accepts a Seoul `district` such as 광진구 or 노원구 and can return the contractor's posted budget and duration for matching sites. These are posted figures, not quotes or a per-pyeong rate. `get_interior_answer` adds `freeTemplate` when a guide has a free Excel or Word file.
 
-[Protocol checks for 1.9.0](https://abis.now/review/mcp-protocol-1.9.0.json)
-
-## What's New in v1.8.1
-
-- **Direct answers for search terms**: `search_interior_answers` now returns `recommendation` and `universeLinks`, so a matching guide, side-by-side material comparison (e.g. 실크 벽지) or the remodeling planner (리모델링 일정) can be cited even when no question article matches.
-- **Pet-friendly photo guide**: circulation and cleaning priorities are supported.
-- Same six public tools, no sign-in. Protocol verification: https://abis.now/review/mcp-protocol-1.8.1.json
-
-## What's New in v1.8.0
-
-- **6th MCP Resource (`abis://interior/areas`)**: Covers 10 Seoul · Gyeonggi · Incheon service area guides (`gwangjin`, `seongdong`, `songpa`, `gangdong`, `gangnam`, `dongdaemun-jungnang`, `mapo-yongsan`, `guri-hanam`, `seongnam-bundang`, `incheon`).
-- **Free Remodeling Timeline & Quote Checklist Planner ([abis.now/planner](https://abis.now/planner))**: Integrated into `plan_remodeling_checklist` and `get_consultation_options` — zero login, zero fixed-price guessing, printable and shareable standardized contractor comparison sheet.
-- **44 Sourced Korean Remodeling Guides ([abis.now/questions](https://abis.now/questions))**: Expanded with bathroom overlay vs. demolition, interior film vs. replacement, officetel remodeling layout, old-house electrical wiring, detached-house remodeling, and rental-investment remodeling.
-- **Interactive 5-Style Before/After Slider ([abis.now/styles](https://abis.now/styles))**: Drag-to-compare Modern, Natural, Minimal, Classic, and Vintage AI examples.
-- **Official MCP Registry**: Published as `now.abis/dongbang-interior` (`v1.8.1`, `active`).
+[Protocol checks for 1.11.0](https://abis.now/review/mcp-protocol-1.11.0.json)
 
 ## Public Web Resources
 
@@ -48,10 +37,10 @@ Two named styles open a side-by-side AI preview. A search for a visible detail c
 | :--- | :--- | :--- |
 | **ABIS Studio (Photo / Floor Plan 3D)** | https://abis.now/studio | Room photo makeover & floor-plan 3D concept generator (login-free within daily limits). |
 | **Free Remodeling Planner** | https://abis.now/planner | 12-step construction order, quote-omission checklist, copyable contractor sheet. |
-| **10 Service Area Guides** | https://abis.now/areas | Seoul · Gyeonggi · Incheon district remodeling guides & real Soomgo review table. |
+| **11 Service Area Guides** | https://abis.now/areas | Seoul · Gyeonggi · Incheon district remodeling guides & real Soomgo review table. |
 | **5 Interior Styles Comparison** | https://abis.now/styles | Interactive before/after comparison slider & palettes. |
-| **44 Interior Planning Guides** | https://abis.now/questions | Practical Korean remodeling Q&A backed by real cases (Markdown at `/index.md`). |
-| **20 Verified Construction Cases** | https://abis.now/cases | Soomgo verified cases (4.8 rating, 39 reviews, zero reviewer PII). |
+| **57 Interior Planning Guides** | https://abis.now/questions | Practical Korean remodeling Q&A backed by real cases (Markdown at `/index.md`). |
+| **30 Construction Case Pages** | https://abis.now/cases | 20 customer reviews and 10 contractor-posted sites with photos. |
 | **All 22 AI Client Integrations** | https://abis.now/integrations | One-click install links, OpenAPI 3.0.3, A2A Agent Card, and ZIP bundles. |
 
 ## Examples
@@ -82,7 +71,7 @@ The extension has no scripts, hooks, local file readers, credentials, or analyti
 - [All 22 AI Client Configs & Claude Code Plugin Marketplace](https://github.com/itproanalysis/abis-integrations)
 - [Privacy policy](https://abis.now/legal/privacy)
 - [Terms](https://abis.now/legal/terms)
-- [Support](https://abis.now/support)
+- [Support](https://abis.now/consultation)
 - [ABIS](https://abis.now)
 
 License: MIT, for this extension's configuration and documentation only. The ABIS service and backend are separate.
