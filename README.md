@@ -2,7 +2,7 @@
 
 Official Gemini CLI extension for **[ABIS Studio](https://abis.now/studio)** & **[Dongbang Interior (동방인테리어)](https://abis.now)** — a 30+ year Korean home interior and remodeling contractor based in Jayang-dong, Gwangjin-gu, Seoul (`서울 광진구 자양로6길 17`), serving **Seoul, Gyeonggi, and Incheon**.
 
-Prepare an ABIS photo-design or floor-plan 3D entry with preserved room/style choices, build a free 12-step remodeling checklist, compare 5 interior styles, inspect 11 capital-region service area guides, read 57 Korean interior planning guides, and get verified consultation links directly inside Gemini CLI.
+Prepare an ABIS photo-design or floor-plan 3D entry with preserved room/style choices, build a free 12-step remodeling checklist, compare 5 interior styles, inspect 11 capital-region service area guides, read 63 Korean interior planning guides, and get verified consultation links directly inside Gemini CLI.
 
 ## Install
 
@@ -25,7 +25,9 @@ Looking for **Claude Code, Cursor, VS Code · Copilot, Codex, Zed, Goose, Mistra
 | 도배, 샷시, 화장실 비용이 궁금해요 | [공사별 평균과 금액 범위](https://abis.now/questions/interior-price-by-work) · 숨고 공개 자료 |
 | 계약금과 잔금은 언제 내나요? | [네 번으로 나누는 예시](https://abis.now/questions/interior-payment-schedule) |
 | 하자보수기간은 몇 년인가요? | [공사별 1·2·3년 표](https://abis.now/questions/interior-warranty-period) |
-| 공정표나 동의서 양식이 필요해요 | [엑셀 공정표](https://abis.now/questions/half-self-schedule) · [워드 동의서](https://abis.now/questions/interior-consent-form) |
+| 공정표·동의서·하자 점검표 양식이 필요해요 | [엑셀 공정표·역산 일정 계산기](https://abis.now/questions/half-self-schedule) · [워드 동의서](https://abis.now/questions/interior-consent-form) · [입주 전 하자 점검표](https://abis.now/questions/interior-defect-inspection) |
+| 계약금·중도금·잔금 계산기가 필요해요 | [공사대금 4분할 계산기 (10·40·35·15%)](https://abis.now/questions/interior-payment-schedule#payment-calculator) · [무료 양식 3종 허브](https://abis.now/planner) |
+| 주방 비용·부가세·철거·집수리 지원금이 궁금해요 | [주방 비용](https://abis.now/questions/kitchen-remodeling-cost) · [부가세·현금영수증](https://abis.now/questions/interior-vat-cash-receipt) · [철거·폐기물](https://abis.now/questions/demolition-and-waste) · [집수리 지원금](https://abis.now/questions/interior-subsidy) |
 
 `search_construction_cases` accepts a Seoul `district` such as 광진구 or 노원구 and can return the contractor's posted budget and duration for matching sites. These are posted figures, not quotes or a per-pyeong rate. `get_interior_answer` adds `freeTemplate` when a guide has a free Excel or Word file.
 
@@ -39,7 +41,7 @@ Looking for **Claude Code, Cursor, VS Code · Copilot, Codex, Zed, Goose, Mistra
 | **Free Remodeling Planner** | https://abis.now/planner | 12-step construction order, quote-omission checklist, copyable contractor sheet. |
 | **11 Service Area Guides** | https://abis.now/areas | Seoul · Gyeonggi · Incheon district remodeling guides & real Soomgo review table. |
 | **5 Interior Styles Comparison** | https://abis.now/styles | Interactive before/after comparison slider & palettes. |
-| **57 Interior Planning Guides** | https://abis.now/questions | Practical Korean remodeling Q&A backed by real cases (Markdown at `/index.md`). |
+| **63 Interior Planning Guides** | https://abis.now/questions | Practical Korean remodeling Q&A backed by real cases (Markdown at `/index.md`). |
 | **30 Construction Case Pages** | https://abis.now/cases | 20 customer reviews and 10 contractor-posted sites with photos. |
 | **All 22 AI Client Integrations** | https://abis.now/integrations | One-click install links, OpenAPI 3.0.3, A2A Agent Card, and ZIP bundles. |
 
